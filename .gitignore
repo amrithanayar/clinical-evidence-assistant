@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/raw/
+data/passages.json
+data/embeddings.json
+logs/
+.idea/
+*.log
+.DS_Store
