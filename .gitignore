@@ -1,8 +1,9 @@
 node_modules/
 .env
-data/raw/
-data/passages.json
-data/embeddings.json
+# downloaded cache (re-fetchable) is ignored; the practice protocol is source material, so it is kept
+data/raw/*
+!data/raw/practice/
+data/*.db*
 logs/
 .idea/
 *.log
